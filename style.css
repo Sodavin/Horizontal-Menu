@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap');
+body {
+    margin: 0px;
+    font-family: "DM Serif Display", sans-serif;
+    overflow-x: clip;
+}
+main {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.navbar {
+    display: flex;
+    align-items: center;
+    background-color: #f7e5c7;
+    padding: 10px 20px;
+}
+.navbar .logo {
+    width: 70px;
+    height: auto;
+    margin-right: 20px;
+}
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+.navbar ul li a {
+    text-decoration: none;
+    font-size: 20px;
+    color: #333;
+    padding: 20px 8px;
+    transition: 0.3s ease;
+    border-radius: 5px;
+}
+.navbar ul li.right {
+    float: right;
+}
+.navbar ul li a:hover {
+    background-color: #333;
+    color: white;
+}
+.navbar ul li a.active {
+    background-color: #0066cc;
+    color: white;
+}
+
